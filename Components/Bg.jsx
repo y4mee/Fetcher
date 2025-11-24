@@ -85,7 +85,7 @@ const Bg = () => {
     <>
       {/* Background Music - Hidden Audio Element */}
       <audio ref={audioRef} loop onLoadedMetadata={handleAudioLoad}>
-        <source src="./Sunsetz - Cigarettes After Sex.mp3" type="audio/mpeg" />
+        <source src="https://woeuxcafijmltululvuh.supabase.co/storage/v1/object/public/Videos/BGM.mp3" type="audio/mpeg" />
         Your browser does not support the audio element.
       </audio>
 
@@ -125,7 +125,7 @@ const Bg = () => {
               playsInline
               className="w-full h-full object-cover absolute"
             >
-              <source src="./Your Name 4K Live wallpaper.mp4" type="video/mp4" />
+              <source src="https://woeuxcafijmltululvuh.supabase.co/storage/v1/object/public/Videos/DarkMode.mp4" type="video/mp4" />
               Your browser does not support the video tag.
             </video>
           </motion.div>
@@ -147,7 +147,8 @@ const Bg = () => {
               onLoadedMetadata={handleVideoLoad}
               className="w-full h-full object-cover absolute"
             >
-              <source src="./Aesthetically beautiful day in life of village kid -Aesthetic Anime Clips｜peaceful,soothing [ AMV ].mp4" type="video/mp4" />
+              <source
+               src="https://woeuxcafijmltululvuh.supabase.co/storage/v1/object/public/Videos/LightMode.mp4" type="video/mp4" />
               Your browser does not support the video tag.
             </video>
           </motion.div>
